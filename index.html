@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeYogi Project</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+<div class="header">Medicine Finder</div>
+
+<div class="container" id="homePage">
+  <input
+    type="text"
+    class="search"
+    placeholder="Search medicine"
+    oninput="searchMedicine(this.value)"
+  />
+  <div id="medicineList"></div>
+</div>
+
+<div class="container" id="altPage">
+  <button class="backBtn" onclick="goBack()">← Back to Search</button>
+  <h3 id="mainMedicine"></h3>
+  <div id="altList"></div>
+</div>
+
+<div class="footer">© 2024 Medicine Finder</div>
+     
+    <script src="script.js"></script>
+  </body>
+</html>
